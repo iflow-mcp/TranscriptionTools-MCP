@@ -1,9 +1,12 @@
 {
-  "name": "transcription-tools-mcp",
+  "name": "@iflow-mcp/transcription-tools-mcp",
   "version": "1.0.0",
   "description": "MCP server for Transcription Tools providing repair, formatting, and summarization capabilities",
   "main": "build/index.js",
   "type": "module",
+  "bin": {
+    "transcription-tools-mcp": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && chmod +x build/index.js",
     "start": "node build/index.js",
